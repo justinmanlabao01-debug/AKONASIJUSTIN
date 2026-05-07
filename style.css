@@ -1,0 +1,23 @@
+body {
+  font-family: Arial, sans-serif;
+  display: flex;
+  gap: 25px;
+}
+
+#products {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.product-card {
+  border: 1px solid #cccccc;
+  padding: 10px;
+  text-align: center;
+}
+
+#cart {
+  border: 2px solid #3333;
+  padding: 15px;
+  width: 300px;
+}
